@@ -1,0 +1,19 @@
+services:
+  - type: worker
+    name: zayvor-tool-bot
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        sync: 9144406420:AAHNz_sobpkR2e2es2cn5iD0PLGAmy5-1hM
+      - key: ADMIN_IDS
+        value: "8424884323"
+      - key: DB_PATH
+        value: /var/data/bot.sqlite3
+    disk:
+      name: zayvor-bot-data
+      mountPath: /var/data
+      sizeGB: 1

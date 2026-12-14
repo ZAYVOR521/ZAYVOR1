@@ -1,0 +1,10 @@
+ZAYVOR TOOL BOT — Render
+
+1) ارفع مجلد المشروع إلى GitHub كمستودع Private.
+2) افتح https://dashboard.render.com
+3) New > Blueprint ثم اربط المستودع.
+4) أدخل BOT_TOKEN و ADMIN_IDS عندما يطلبهما Render.
+5) راجع تكلفة Background Worker والقرص الدائم ثم Deploy.
+
+التفاصيل في RENDER_GUIDE_AR.md
+لا تشارك BOT_TOKEN مع أي شخص.

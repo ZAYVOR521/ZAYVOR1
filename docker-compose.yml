@@ -1,0 +1,10 @@
+services:
+  zayvor-bot:
+    build: .
+    container_name: zayvor-tool-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    init: true

@@ -1,0 +1,21 @@
+[Unit]
+Description=ZAYVOR TOOL BOT
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/ZAYVOR_TOOL_BOT
+EnvironmentFile=/opt/ZAYVOR_TOOL_BOT/.env
+ExecStart=/opt/ZAYVOR_TOOL_BOT/.venv/bin/python /opt/ZAYVOR_TOOL_BOT/bot.py
+Restart=always
+RestartSec=5
+User=zayvor
+Group=zayvor
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/opt/ZAYVOR_TOOL_BOT/data
+
+[Install]
+WantedBy=multi-user.target

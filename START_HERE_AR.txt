@@ -1,0 +1,6 @@
+ZAYVOR TOOL BOT - VPS
+
+للنشر على Ubuntu/Debian راجع VPS_GUIDE_AR.md.
+الطريقة الموصى بها: systemd مع VPS_INSTALL_AR.sh.
+ضع BOT_TOKEN و ADMIN_IDS في /opt/ZAYVOR_TOOL_BOT/.env ولا تشارك الملف.
+لمشاهدة السجل: sudo journalctl -u zayvor-bot -f
